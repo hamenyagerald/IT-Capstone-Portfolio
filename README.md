@@ -1,14 +1,43 @@
-# Hamenyimana Gerald — IT Capstone Portfolio
+# Hamenyimana Gerald — Professional IT Portfolio
+
+This repository contains a responsive personal portfolio website created for
+Hamenyimana Gerald.
+
+## Website sections
+
+- Home
+- About
+- Technical and professional skills
+- Projects
+- Spiritual and professional growth
+- Ethical dilemma analysis
+- Reflection
+- Contact
+- References
+
+## Files
+
+- `index.html` — website content
+- `style.css` — design and responsive layout
+- `script.js` — menu, dark mode, animations, and current year
 
 ## Publish with GitHub Pages
 
-1. Create a new public GitHub repository.
-2. Upload `index.html` and `style.css`.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Choose **main** and **/root**, then click **Save**.
-6. Submit the published website URL in Canvas using **Website URL**.
+1. Upload all three files to the root of your GitHub repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose the **main** branch and **/(root)** folder.
+5. Click **Save**.
 
-The address normally looks like:
+Your site will be available at:
 
-`https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`
+`https://hamenyagerald.github.io/IT-Capstone-Portfolio/`
+
+## Important customization
+
+Before using the site professionally, edit `index.html` and replace:
+
+- `your-email@example.com` with your real email address.
+- “Request My Resume” with a link to your resume PDF after uploading the PDF.
+- The initials avatar with a real professional photograph if desired.
+- Project descriptions with screenshots and links to your actual work.
